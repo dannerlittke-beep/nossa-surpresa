@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Meu Maior Presente",
+      "hasCanvas": false,
+      "bodyTextLen": 81,
+      "bodyTextHash": "b653ea538cd12e7e07df6689b73edaba32be38750f7b38997a55dbc2140717fc",
+      "bodyTextPrefix": "Nosso livro de Natal Toque na capa para abrir Meu Maior Presente",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Meu Maior Presente",
+      "hasCanvas": false,
+      "bodyTextLen": 81,
+      "bodyTextHash": "b653ea538cd12e7e07df6689b73edaba32be38750f7b38997a55dbc2140717fc",
+      "bodyTextPrefix": "Nosso livro de Natal Toque na capa para abrir Meu Maior Presente",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
